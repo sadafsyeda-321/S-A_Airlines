@@ -1,0 +1,7 @@
+D:\2nd Semester\OOP\Project_with_Database\Project_with_Database\bin\Debug\Project_with_Database.exe.config
+D:\2nd Semester\OOP\Project_with_Database\Project_with_Database\bin\Debug\Project_with_Database.exe
+D:\2nd Semester\OOP\Project_with_Database\Project_with_Database\bin\Debug\Project_with_Database.pdb
+D:\2nd Semester\OOP\Project_with_Database\Project_with_Database\obj\Debug\Project_with_Database.csproj.AssemblyReference.cache
+D:\2nd Semester\OOP\Project_with_Database\Project_with_Database\obj\Debug\Project_with_Database.csproj.CoreCompileInputs.cache
+D:\2nd Semester\OOP\Project_with_Database\Project_with_Database\obj\Debug\Project_with_Database.exe
+D:\2nd Semester\OOP\Project_with_Database\Project_with_Database\obj\Debug\Project_with_Database.pdb
