@@ -3,12 +3,55 @@
   "WorkspaceRootPath": "D:\\2nd Semester\\OOP\\DesktopProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5F03BA20-F70A-4B29-9F1A-E57BEC7692F2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\form\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5F03BA20-F70A-4B29-9F1A-E57BEC7692F2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\form\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\model\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\model\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5F03BA20-F70A-4B29-9F1A-E57BEC7692F2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{5F03BA20-F70A-4B29-9F1A-E57BEC7692F2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\servicelayer\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\servicelayer\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\repositorylayer\\passengerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\repositorylayer\\passengerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\repositorylayer\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\repositorylayer\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\projectforms\\passengerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\projectforms\\passengerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|D:\\2nd Semester\\OOP\\DesktopProject\\desktopproject\\projectforms\\passengerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\projectforms\\passengerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\projectforms\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\projectforms\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|D:\\2nd Semester\\OOP\\DesktopProject\\desktopproject\\projectforms\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\projectforms\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|D:\\2nd Semester\\OOP\\DesktopProject\\desktopproject\\projectforms\\adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\projectforms\\adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\projectforms\\homepage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\projectforms\\homepage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|d:\\2nd semester\\oop\\desktopproject\\desktopproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A78BC39-1C63-A5D1-DFFD-0B877E9268C2}|DesktopProject\\DesktopProject.csproj|solutionrelative:desktopproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\2nd Semester\\OOP\\Project_with_Database\\Project_with_Database\\Model\\Admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,22 +61,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Login.cs",
-              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Form\\Login.cs",
-              "RelativeDocumentMoniker": "DesktopProject\\Form\\Login.cs",
-              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Form\\Login.cs",
-              "RelativeToolTip": "DesktopProject\\Form\\Login.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAADwvwoAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:54:48.576Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
@@ -45,15 +74,177 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Form1.cs",
-              "RelativeDocumentMoniker": "DesktopProject\\Form1.cs",
-              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Form1.cs [Design]",
-              "RelativeToolTip": "DesktopProject\\Form1.cs [Design]",
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Model\\User.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\Model\\User.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Model\\User.cs",
+              "RelativeToolTip": "DesktopProject\\Model\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:49:39.375Z",
+              "WhenOpened": "2026-12-16T05:26:03.266Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Passenger.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Model\\Passenger.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\Model\\Passenger.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Model\\Passenger.cs",
+              "RelativeToolTip": "DesktopProject\\Model\\Passenger.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAjwA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T05:24:42.18Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\RepositoryLayer\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\RepositoryLayer\\AdminRepository.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\RepositoryLayer\\AdminRepository.cs",
+              "RelativeToolTip": "DesktopProject\\RepositoryLayer\\AdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T05:24:06.162Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PassengerRepository.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\RepositoryLayer\\PassengerRepository.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\RepositoryLayer\\PassengerRepository.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\RepositoryLayer\\PassengerRepository.cs",
+              "RelativeToolTip": "DesktopProject\\RepositoryLayer\\PassengerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T05:23:56.265Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ServiceLayer\\TicketService.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\ServiceLayer\\TicketService.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ServiceLayer\\TicketService.cs",
+              "RelativeToolTip": "DesktopProject\\ServiceLayer\\TicketService.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAASwFAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T04:58:00.763Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PassengerForm.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\PassengerForm.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\ProjectForms\\PassengerForm.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\PassengerForm.cs",
+              "RelativeToolTip": "DesktopProject\\ProjectForms\\PassengerForm.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAAAMQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T04:48:17.034Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PassengerForm.cs [Design]",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\PassengerForm.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\ProjectForms\\PassengerForm.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\PassengerForm.cs [Design]",
+              "RelativeToolTip": "DesktopProject\\ProjectForms\\PassengerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T05:19:33.979Z",
               "EditorCaption": " [Design]",
               "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminLogin.cs [Design]",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\AdminLogin.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\ProjectForms\\AdminLogin.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\AdminLogin.cs [Design]",
+              "RelativeToolTip": "DesktopProject\\ProjectForms\\AdminLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T05:15:09.363Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Homepage.cs [Design]",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\Homepage.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\ProjectForms\\Homepage.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\Homepage.cs [Design]",
+              "RelativeToolTip": "DesktopProject\\ProjectForms\\Homepage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:41:37.717Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Homepage.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\Homepage.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\ProjectForms\\Homepage.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\Homepage.cs",
+              "RelativeToolTip": "DesktopProject\\ProjectForms\\Homepage.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T12:00:24.952Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Homepage.Designer.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\Homepage.Designer.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\ProjectForms\\Homepage.Designer.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\ProjectForms\\Homepage.Designer.cs",
+              "RelativeToolTip": "DesktopProject\\ProjectForms\\Homepage.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:41:00.103Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Program.cs",
+              "RelativeDocumentMoniker": "DesktopProject\\Program.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\DesktopProject\\DesktopProject\\Program.cs",
+              "RelativeToolTip": "DesktopProject\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAEwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T10:06:41.684Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\2nd Semester\\OOP\\Project_with_Database\\Project_with_Database\\Model\\Admin.cs",
+              "RelativeDocumentMoniker": "..\\Project_with_Database\\Project_with_Database\\Model\\Admin.cs",
+              "ToolTip": "D:\\2nd Semester\\OOP\\Project_with_Database\\Project_with_Database\\Model\\Admin.cs",
+              "RelativeToolTip": "..\\Project_with_Database\\Project_with_Database\\Model\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T04:34:38.964Z",
+              "OwnerCaption": "%3"
             }
           ]
         }
