@@ -1,4 +1,4 @@
-﻿namespace SpaceShooter
+﻿namespace GameFramework
 {
     partial class Form1
     {
@@ -28,36 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
-            player = new PictureBox();
-            ((System.ComponentModel.ISupportInitialize)player).BeginInit();
-            SuspendLayout();
-            // 
-            // player
-            // 
-            player.BackColor = Color.Transparent;
-            player.Image = Properties.Resources.playerShip1_blue;
-            player.Location = new Point(212, 271);
-            player.Name = "player";
-            player.Size = new Size(99, 75);
-            player.SizeMode = PictureBoxSizeMode.StretchImage;
-            player.TabIndex = 0;
-            player.TabStop = false;
-            // 
-            // Form1
-            // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            components = new System.ComponentModel.Container();
             AutoScaleMode = AutoScaleMode.Font;
-            BackgroundImage = Properties.Resources.Background_2_Stars;
             ClientSize = new Size(800, 450);
-            Controls.Add(player);
-            Name = "Form1";
             Text = "Form1";
-            ((System.ComponentModel.ISupportInitialize)player).EndInit();
-            ResumeLayout(false);
         }
 
         #endregion
-
-        private PictureBox player;
     }
 }

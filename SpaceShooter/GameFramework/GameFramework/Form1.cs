@@ -1,4 +1,4 @@
-namespace SpaceShooter
+namespace GameFramework
 {
     public partial class Form1 : Form
     {
