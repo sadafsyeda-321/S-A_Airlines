@@ -55,6 +55,8 @@ namespace SpaceShooter
                     break;
                 }
             }
+            playerHealth.Left = playerShip.Left;
+            playerHealth.Top = playerShip.Bottom + 5;
         }
         private PictureBox createEnemy(Image image)
         {

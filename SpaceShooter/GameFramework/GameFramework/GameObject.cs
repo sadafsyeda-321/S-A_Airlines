@@ -7,8 +7,8 @@ namespace GameFramework
     public class GameObject
     {
         public PictureBox Pb;
-        bool isFallUnderGravity = false;
-        public GameObject(Image img, int left, int top, bool isFallUnderGravity)
+        IMovement controller;
+        public GameObject(Image img, int left, int top, IMovement controller)
         {
             Pb =new PictureBox();
             Pb.Image = img;
@@ -17,14 +17,12 @@ namespace GameFramework
             Pb.BackColor = Color.Transparent;
             Pb.Left = left;
             Pb.Top = top;
-            this.isFallUnderGravity = isFallUnderGravity;
+            this.controller = controller;
         }
-        public void update(int gravity)
+        public void update()
         {
-            if (isFallUnderGravity)
-            {
-                Pb.Top = Pb.Top + gravity;
+            this.Pb.Location = controller.move(this.Pb.Location);
             }
         }
     }
-}
+

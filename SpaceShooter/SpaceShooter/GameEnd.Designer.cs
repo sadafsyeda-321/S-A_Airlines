@@ -43,6 +43,7 @@
             Exit.TabIndex = 0;
             Exit.Text = "Exit";
             Exit.TextAlign = HorizontalAlignment.Center;
+            Exit.Click += Exit_Click;
             Exit.TextChanged += Exit_TextChanged;
             // 
             // Restart
@@ -56,6 +57,7 @@
             Restart.TabIndex = 1;
             Restart.Text = "Restart";
             Restart.TextAlign = HorizontalAlignment.Center;
+            Restart.Click += Restart_Click;
             Restart.TextChanged += Restart_TextChanged;
             // 
             // GameEnd

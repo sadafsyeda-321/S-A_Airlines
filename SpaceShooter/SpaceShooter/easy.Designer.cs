@@ -39,7 +39,7 @@
             // 
             playerShip.BackColor = Color.Transparent;
             playerShip.Image = Properties.Resources.playerShip1_blue;
-            playerShip.Location = new Point(352, 189);
+            playerShip.Location = new Point(351, 291);
             playerShip.Name = "playerShip";
             playerShip.Size = new Size(99, 75);
             playerShip.SizeMode = PictureBoxSizeMode.StretchImage;
@@ -49,12 +49,12 @@
             // timer1
             // 
             timer1.Enabled = true;
-            timer1.Interval = 500;
+            timer1.Interval = 250;
             timer1.Tick += timer1_Tick;
             // 
             // playerHealth
             // 
-            playerHealth.Location = new Point(351, 270);
+            playerHealth.Location = new Point(351, 372);
             playerHealth.Name = "playerHealth";
             playerHealth.Size = new Size(100, 10);
             playerHealth.TabIndex = 1;

@@ -35,5 +35,12 @@ namespace SpaceShooter
             f4.Show();
             this.Hide();
         }
+
+        private void frame_Click(object sender, EventArgs e)
+        {
+            frame f5 = new frame();
+            f5.Show();
+            this.Hide();
+        }
     }
 }

@@ -24,5 +24,15 @@ namespace SpaceShooter
         {
             this.DialogResult = DialogResult.No;
         }
+
+        private void Restart_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Exit_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

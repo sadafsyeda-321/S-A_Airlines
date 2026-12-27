@@ -9,15 +9,14 @@ namespace GameFramework
         int gravity = 10;
         List<GameObject> gameObjectList;
         Form container;
-        public Game(int gravity, Form container)
+        public Game(Form container)
         {
-            this.gravity = gravity;
             gameObjectList = new List<GameObject>();
             this.container = container;
         }
-        public void addGameObject(Image img, int left, int top, bool isFallUnderGravity)
+        public void addGameObject(Image img, int left, int top, IMovement controller)
         {
-            GameObject gameObject = new GameObject(img, left, top, isFallUnderGravity);
+            GameObject gameObject = new GameObject(img, left, top, controller);
             gameObjectList.Add(gameObject);
             container.Controls.Add(gameObject.Pb);
         }
@@ -25,7 +24,7 @@ namespace GameFramework
         {
             foreach (GameObject go in gameObjectList)
             {
-                go.update(this.gravity);
+                go.update();
             }
         }
     }

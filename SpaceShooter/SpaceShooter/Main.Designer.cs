@@ -32,6 +32,7 @@
             button1 = new Button();
             button2 = new Button();
             button3 = new Button();
+            frame = new Button();
             SuspendLayout();
             // 
             // label1
@@ -80,12 +81,24 @@
             button3.UseVisualStyleBackColor = false;
             button3.Click += button3_Click;
             // 
+            // frame
+            // 
+            frame.BackColor = Color.Plum;
+            frame.Location = new Point(285, 363);
+            frame.Name = "frame";
+            frame.Size = new Size(175, 40);
+            frame.TabIndex = 4;
+            frame.Text = "Frame";
+            frame.UseVisualStyleBackColor = false;
+            frame.Click += frame_Click;
+            // 
             // Main
             // 
             AutoScaleDimensions = new SizeF(9F, 19F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.background_with_stars;
             ClientSize = new Size(1029, 570);
+            Controls.Add(frame);
             Controls.Add(button3);
             Controls.Add(button2);
             Controls.Add(button1);
@@ -104,5 +117,6 @@
         private Button button1;
         private Button button2;
         private Button button3;
+        private Button frame;
     }
 }

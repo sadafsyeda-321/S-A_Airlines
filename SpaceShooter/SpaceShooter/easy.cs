@@ -1,4 +1,5 @@
 using EZInput;
+using System.Drawing;
 using GameFramework;
 
 namespace SpaceShooter
@@ -9,26 +10,25 @@ namespace SpaceShooter
         List<PictureBox> playerFires = new List<PictureBox>();
         List<PictureBox> enemyFire = new List<PictureBox>();
         PictureBox enemyBlue;
+        string blueDirection = "MovingRight";
         int enemyBlueLastTimeFire = 0;
-        int enemyBlueTimeToFire = 20;
+        int enemyBlueTimeToFire = 10;
         bool isBlueLive = true;
         Random rand = new Random();
         public easy()
         {
             InitializeComponent();
         }
-
         private void Form1_Load(object sender, EventArgs e)
         {
             enemyBlue = createEnemy(SpaceShooter.Properties.Resources.enemyBlue);
             this.Controls.Add(enemyBlue);
-            game = new Game(10,this);
-            game.addGameObject(Properties.Resources.enemyLaser01, 40, 10, false);
-            game.addGameObject(Properties.Resources.enemyBlue, 120, 10, false);
-            game.addGameObject(Properties.Resources.enemyBlack, 250, 10, true);
-            //game.addGameObject(Properties.Resources.enemyLaser01, 40, 10, false);
+            game = new Game(this);
+            System.Drawing.Point boundary = new System.Drawing.Point(this.Width, this.Height);
+            game.addGameObject(Properties.Resources.enemyLaser01, 40, 10, new HorizontalPatrol(8, boundary, "left"));
+            game.addGameObject(Properties.Resources.enemyBlue, 120, 10, new HorizontalPatrol(20, boundary, "left"));
+            game.addGameObject(Properties.Resources.enemyBlack, 250, 60, new VerticalPatrol(8, boundary, "right"));
         }
-
         private void timer1_Tick(object sender, EventArgs e)
         {
             if (Keyboard.IsKeyPressed(Key.RightArrow))
@@ -63,39 +63,39 @@ namespace SpaceShooter
                     break;
                 }
             }
-                enemyBlueLastTimeFire++;
-                enemyBlueTimeToFire++;
-                if (enemyBlueLastTimeFire >= enemyBlueTimeToFire)
-                {
-                    Image fireImg = SpaceShooter.Properties.Resources.enemyLaser01;
-                    PictureBox pbFire = createFire(fireImg, enemyBlue);
-                    enemyFire.Add(pbFire);
-                    this.Controls.Add(pbFire);
-                }
-            foreach (PictureBox fire in enemyFire)
+            moveEnemy(enemyBlue, ref blueDirection);
+            playerHealth.Left = playerShip.Left;
+            playerHealth.Top = playerShip.Bottom;
+            enemyBlueLastTimeFire++;
+            if (enemyBlueLastTimeFire >= enemyBlueTimeToFire)
             {
-                fire.Top -= 20;
-                if (fire.Bottom < 0)
-                {
-                    playerFires.Remove(fire);
-                    this.Controls.Remove(fire);
-                    fire.Dispose();
-                    break;
-                }
+                Image fireImg = SpaceShooter.Properties.Resources.enemyLaser01;
+                PictureBox pbFire = createFire(fireImg, enemyBlue);
+                enemyFire.Add(pbFire);
+                this.Controls.Add(pbFire);
+                enemyBlueLastTimeFire = 0;
             }
-            foreach(PictureBox fire in enemyFire)
+            foreach (PictureBox fire in enemyFire.ToList())
             {
                 fire.Top += 20;
-            }
-            foreach (PictureBox fire in enemyFire)
-            {
-                if (fire.Bounds.IntersectsWith(playerShip.Bounds))
+                bool hit = fire.Bounds.IntersectsWith(playerShip.Bounds);
+                if (hit)
                 {
-                    if (playerHealth.Value > 0)
-                    {
-                        playerHealth.Value = playerHealth.Value - 10;
-                    }
+                    playerHealth.Value = Math.Max(0, playerHealth.Value - 10);
                 }
+                if (hit || fire.Top > this.Height)
+                {
+                    enemyFire.Remove(fire);
+                    this.Controls.Remove(fire);
+                    fire.Dispose();
+                }
+            }
+            if (playerHealth.Value == 0)
+            {
+                timer1.Enabled = false;
+                MessageBox.Show("Game Over");
+                Application.Exit();
+                return;
             }
             foreach(PictureBox fire in playerFires)
             {
@@ -116,7 +116,7 @@ namespace SpaceShooter
         {
             PictureBox pbEnemy = new PictureBox();
             int left = rand.Next(30, this.Width);
-            int top = rand.Next(5, image.Height + 20);
+            int top = rand.Next(10, image.Height + 20);
             pbEnemy.Left = left;
             pbEnemy.Top = top;
             pbEnemy.Width = image.Width;

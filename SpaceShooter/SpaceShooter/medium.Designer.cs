@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             playerShip = new PictureBox();
+            playerHealth = new ProgressBar();
             ((System.ComponentModel.ISupportInitialize)playerShip).BeginInit();
             SuspendLayout();
             // 
@@ -43,12 +44,21 @@
             playerShip.TabIndex = 0;
             playerShip.TabStop = false;
             // 
+            // playerHealth
+            // 
+            playerHealth.Location = new Point(273, 357);
+            playerHealth.Name = "playerHealth";
+            playerHealth.Size = new Size(100, 10);
+            playerHealth.TabIndex = 1;
+            playerHealth.Value = 100;
+            // 
             // medium
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.background_with_stars;
             ClientSize = new Size(800, 450);
+            Controls.Add(playerHealth);
             Controls.Add(playerShip);
             DoubleBuffered = true;
             Name = "medium";
@@ -60,5 +70,6 @@
         #endregion
 
         private PictureBox playerShip;
+        private ProgressBar playerHealth;
     }
 }
